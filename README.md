@@ -1,4 +1,5 @@
 # Saurabh Raj Kathayat – Personal Portfolio
+🌐 **Live Portfolio:** https://saurabh-portfolio.vercel.app
 
 A personal portfolio website showcasing my education, technical skills, professional experience, projects, and certifications.
 
@@ -46,7 +47,7 @@ Run the development server:
 npm run dev
 ```
 
-Open https://saurabh-portfolio-green.vercel.app/ in your browser.
+Open http://localhost:3000 in your browser.
 
 ## Author
 
