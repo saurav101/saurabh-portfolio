@@ -46,7 +46,7 @@ Run the development server:
 npm run dev
 ```
 
-Open http://localhost:3000](https://saurabh-portfolio-green.vercel.app/ in your browser.
+Open https://saurabh-portfolio-green.vercel.app/ in your browser.
 
 ## Author
 
